@@ -13,12 +13,12 @@
 **GARANZIA DI SUCCESSO**: Viene calcolato e mostrato il punteggio finale, definendo la coppia di giocatori vincitrice.
 
 **SCENARIO PRINCIPALE DI SUCCESSO**: 
-1. Il giocatore si collega ad una lobby già esistente.
-2. Una volta raggiunti i 4 giocatori nella stessa lobby, la partita viene avviata.
-3. Ogni giocatore, a turno, effettua la propria mossa.
-4. Una volta terminate le carte in gioco, la partita termina.
-5. Viene calcolato il punteggio totale delle due squadre.
-6. Viene mostrata la coppia vincitrice.
+  1. Il giocatore si collega ad una lobby già esistente.
+  2. Una volta raggiunti i 4 giocatori nella stessa lobby, la partita viene avviata.
+  3. Ogni giocatore, a turno, effettua la propria mossa.
+  4. Una volta terminate le carte in gioco, la partita termina.
+  5. Viene calcolato il punteggio totale delle due squadre.
+  6. Viene mostrata la coppia vincitrice.
 
 **ESTENSIONI**: 
 
