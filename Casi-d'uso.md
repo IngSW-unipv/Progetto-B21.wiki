@@ -1,0 +1,28 @@
+## UC1: partecipa partita
+
+**PORTATA:** Simulatore "scopone scientifico".
+**LIVELLO:** Obiettivo Utente
+ATTORE PRIMARIO: GIOCATORE
+PARTI INTERESSATE: I GIOCATORI
+PRE-CONDIZIONI: I GIOCATORI DEVONO ESSERE 4
+GARANZIA DI SUCCESSO: VIENE CALCOLATO E MOSTRATO IL PUNTEGGIO FINALE, DEFINENDO LA COPPIA DI GIOCATORI VINCITRICE
+SCENARIO PRINCIPALE DI SUCCESSO: 
+1. Il giocatore si collega ad una lobby già esistente.
+2. Una volta raggiunti i 4 giocatori nella stessa lobby, la partita viene avviata.
+3. Ogni giocatore, a turno, effettua la propria mossa.
+4. Una volta terminate le carte in gioco, la partita termina.
+5. Viene calcolato il punteggio totale delle due squadre.
+6. Viene mostrata la coppia vincitrice.
+ESTENSIONI: 
+*a. All'improvviso almeno uno dei giocatori abbandona la partita:
+    1.La connessione con uno dei giocatori viene interrotta.
+    2.Il sistema avvia un timer di durata fissa.
+    3.Se il timer scade, la partita in corso termina:
+         3.a La squadra del giocatore che ha abbandonato la partita viene dichiarata sconfitta.
+    4.Se il giocatore in questione si ricollega prima che il timer scada, la partita viene ripristinata al punto in cui era stata interrotta.
+         4.a La partita continua normalmente.
+
+
+
+UC2: crea una lobby
+Il giocatore avvia il sistema, decide la modalità della partita e crea una lobby pubblica, scegliendo il nome ed aggiungendo eventualmente una password per renderla privata.
