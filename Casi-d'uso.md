@@ -1,6 +1,14 @@
-## UC1: partecipa partita
+## UC1: Creazione account
 
-**PORTATA:** Simulatore "scopone scientifico".
+Il giocatore avvia il gioco, seleziona l'opzione per la creazione dell'account, immettere un nome utente e una password che saranno poi utilizzati per accedere nuovamente all'account.
+
+## UC2: Creazione di una lobby
+
+Il giocatore avvia il gioco, decide la modalità della partita e crea una lobby pubblica, scegliendo il nome ed aggiungendo eventualmente una password per renderla privata.
+
+## UC3: Partecipa ad una partita
+
+**PORTATA:** Gioco "scopone scientifico".
 
 **LIVELLO:** Obiettivo Utente.
 
@@ -8,7 +16,7 @@
 
 **PARTI INTERESSATE**: 4 Giocatori.
 
-**PRE-CONDIZIONI**: I giocatori devono essere 4.
+**PRE-CONDIZIONI**: Il gioco deve essere aggiornato all'ultima versione disponibile e i giocatori devono essere 4.
 
 **GARANZIA DI SUCCESSO**: Viene calcolato e mostrato il punteggio finale, definendo la coppia di giocatori vincitrice.
 
@@ -24,15 +32,20 @@
 
 *a. All'improvviso almeno uno dei giocatori abbandona la partita:
 
-    1. La connessione con uno dei giocatori viene interrotta.
-    2. Il sistema avvia un timer di durata fissa.
-    3a. Se il timer scade, la partita in corso termina:
-         4a. La squadra del giocatore che ha abbandonato la partita viene dichiarata sconfitta.
-    3b. Se il giocatore in questione si ricollega prima che il timer scada, la partita viene ripristinata al punto in cui era stata interrotta.
-         4b. La partita continua normalmente.
+  1. La connessione con uno dei giocatori viene interrotta.
+  2. Il gioco avvia un timer di durata fissa.
 
+  3(a) Se il timer scade, la partita in corso termina:
 
+      La squadra del giocatore che ha abbandonato la partita viene dichiarata sconfitta.
 
-## UC2: creazione di una lobby
+  3(b) Se il giocatore in questione si ricollega prima che il timer scada, la partita viene ripristinata al punto in cui era stata interrotta:
 
-Il giocatore avvia il sistema, decide la modalità della partita e crea una lobby pubblica, scegliendo il nome ed aggiungendo eventualmente una password per renderla privata.
+      La partita continua normalmente.
+
+**REQUISITI SPECIALI:** 
+* Interfaccia utente grafica o testuale.
+
+**PROBLEMI APERTI:**
+* Far sì che il gioco sia multipiattaforma, ossia disponibile sia su dispositivo mobile sia su pc
+
