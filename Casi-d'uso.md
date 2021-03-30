@@ -1,11 +1,17 @@
 ## UC1: partecipa partita
 
 **PORTATA:** Simulatore "scopone scientifico".
+
 **LIVELLO:** Obiettivo Utente
+
 ATTORE PRIMARIO: GIOCATORE
-PARTI INTERESSATE: I GIOCATORI
+
+PARTI INTERESSATE: 4 GIOCATORI
+
 PRE-CONDIZIONI: I GIOCATORI DEVONO ESSERE 4
+
 GARANZIA DI SUCCESSO: VIENE CALCOLATO E MOSTRATO IL PUNTEGGIO FINALE, DEFINENDO LA COPPIA DI GIOCATORI VINCITRICE
+
 SCENARIO PRINCIPALE DI SUCCESSO: 
 1. Il giocatore si collega ad una lobby già esistente.
 2. Una volta raggiunti i 4 giocatori nella stessa lobby, la partita viene avviata.
