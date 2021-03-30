@@ -24,12 +24,12 @@
 
 *a. All'improvviso almeno uno dei giocatori abbandona la partita:
 
-    1.La connessione con uno dei giocatori viene interrotta.
-    2.Il sistema avvia un timer di durata fissa.
-    3.Se il timer scade, la partita in corso termina:
-         3.a La squadra del giocatore che ha abbandonato la partita viene dichiarata sconfitta.
-    4.Se il giocatore in questione si ricollega prima che il timer scada, la partita viene ripristinata al punto in cui era stata interrotta.
-         4.a La partita continua normalmente.
+    1. La connessione con uno dei giocatori viene interrotta.
+    2. Il sistema avvia un timer di durata fissa.
+    3a. Se il timer scade, la partita in corso termina:
+         4a. La squadra del giocatore che ha abbandonato la partita viene dichiarata sconfitta.
+    3b. Se il giocatore in questione si ricollega prima che il timer scada, la partita viene ripristinata al punto in cui era stata interrotta.
+         4b. La partita continua normalmente.
 
 
 
