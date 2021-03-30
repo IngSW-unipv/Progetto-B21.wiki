@@ -30,5 +30,6 @@ ESTENSIONI:
 
 
 
-UC2: crea una lobby
+## UC2: creazione di una lobby
+
 Il giocatore avvia il sistema, decide la modalità della partita e crea una lobby pubblica, scegliendo il nome ed aggiungendo eventualmente una password per renderla privata.
