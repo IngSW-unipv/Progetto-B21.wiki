@@ -29,7 +29,7 @@ Il giocatore avvia il gioco, decide la modalità della partita e crea una lobby 
 
   _Vengono ripetuti i punti 3,4,5 finché una delle due squadre non raggiunge il punteggio prestabilito._
 
-  7. La partita termina e viene mostrata la coppia vincitrice.
+  6. La partita termina e viene mostrata la coppia vincitrice.
 
 **ESTENSIONI**: 
 
