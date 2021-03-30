@@ -35,16 +35,15 @@ Il giocatore avvia il gioco, decide la modalità della partita e crea una lobby 
 
 *a. All'improvviso almeno uno dei giocatori abbandona la partita:
 
-  1. La connessione con uno dei giocatori viene interrotta.
-  2. Il gioco avvia un timer di durata fissa.
+ 1.La connessione con uno dei giocatori viene interrotta.
 
-  3(a) Se il timer scade, la partita in corso termina:
+ 2.Il gioco avvia un timer di durata fissa.
 
-      La squadra del giocatore che ha abbandonato la partita viene dichiarata sconfitta.
+  3.a Se il timer scade, la partita in corso termina: la squadra del giocatore che ha abbandonato la partita viene dichiarata sconfitta.
 
-  3(b) Se il giocatore in questione si ricollega prima che il timer scada, la partita viene ripristinata al punto in cui era stata interrotta:
+  3.b Se il giocatore in questione si ricollega prima che il timer scada, la partita viene ripristinata al punto in cui era stata interrotta: la partita continua normalmente.
 
-      La partita continua normalmente.
+      
 
 **REQUISITI SPECIALI:** 
 * Interfaccia utente grafica o testuale.
