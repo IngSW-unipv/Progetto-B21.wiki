@@ -108,3 +108,6 @@ In caso di ulteriore parità si proseguirà con altre smazzate sino a che non sa
 Scopone normale o a 9 carte: si distribuiscono 9 carte a testa e 4 se ne mettono sul tavolo
 
 Scopone scientificoo a 10 carte: si distribuiscono 10 carte a testa senza mettere carte sul tavolo
+
+
+Fonte: https://giochistars.it/scopone-scientifico/regole-scopone-scientifico/
