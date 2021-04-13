@@ -8,15 +8,25 @@ Lo scopone scientifico è un gioco che richiede grandi capacità di memoria e co
 Si gioca con un mazzo di 40 carte italiane tradizionali. I giocatori possono selezionare il tipo di carte (napoletane, piacentine, …).
 
 Il valore delle carte
+
 Re (K)			10
+
 Cavallo / Donna (Q)	9
+
 Fante (J)		8
+
 7			7
+
 6			6
+
 5			5
+
 4			4
+
 3			3
+
 2			2
+
 Asso (A)		1
 
 ### Termini
@@ -63,12 +73,19 @@ Denari		6 o più carte di denari (o quadri) valgono 1 punto
 Carte		21 o più carte valgono 1 punto
 Primiera	vale 1 punto
 Ai fini della primiera, il valore delle carte è il seguente:
+
 Carta			Valore
+
 7			21 punti
+
 6			18 punti
+
 Asso			16 punti
+
 5, 4, 3, 2		Rispettivamente 15,14,13,12 punti
+
 Re, Cavallo e Fante	10 punti
+
 Si aggiudica la primiera il giocatore o coppia che mostra le 4 carte, una per ogni seme, la cui somma di valori è maggiore.
 Qualora per la primiera un giocatore non abbia almeno una carta da mostrare per ogni seme, allora la sua primiera è considerata nulla.
 
