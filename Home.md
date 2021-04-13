@@ -7,4 +7,4 @@ Elenco dei documenti
 * [[Architettura]]: descrizione dell'architettura del progetto
 * [[Progetto]]: documentazione di progetto (design)
 * [[Verifica e convalida]]: descrizione dei test 
-
+* [[Regole di dominio]]: regole del gioco
