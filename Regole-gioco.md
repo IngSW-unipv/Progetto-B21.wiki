@@ -7,27 +7,27 @@ Lo scopone scientifico è un gioco che richiede grandi capacità di memoria e co
 ### Regole del gioco
 Si gioca con un mazzo di 40 carte italiane tradizionali. I giocatori possono selezionare il tipo di carte (napoletane, piacentine, …).
 
-Il valore delle carte
+Il valore delle carte:
 
-Re (K)			10
+Re (K):			10
 
-Cavallo / Donna (Q)	9
+Cavallo / Donna (Q):	9
 
-Fante (J)		8
+Fante (J):		8
 
-7			7
+7:			7
 
-6			6
+6:			6
 
-5			5
+5:			5
 
-4			4
+4:			4
 
-3			3
+3:			3
 
-2			2
+2:			2
 
-Asso (A)		1
+Asso (A):		1
 
 ### Termini
 smazzata: la fase di gioco che inizia con la distribuzione delle carte e si conclude con il conteggio dei punti;
@@ -74,17 +74,17 @@ Carte		21 o più carte valgono 1 punto
 Primiera	vale 1 punto
 Ai fini della primiera, il valore delle carte è il seguente:
 
-Carta			Valore
+Carta:			Valore
 
-7			21 punti
+7:			21 punti
 
-6			18 punti
+6:			18 punti
 
-Asso			16 punti
+Asso:			16 punti
 
-5, 4, 3, 2		Rispettivamente 15,14,13,12 punti
+5, 4, 3, 2:		Rispettivamente 15,14,13,12 punti
 
-Re, Cavallo e Fante	10 punti
+Re, Cavallo e Fante:	10 punti
 
 Si aggiudica la primiera il giocatore o coppia che mostra le 4 carte, una per ogni seme, la cui somma di valori è maggiore.
 Qualora per la primiera un giocatore non abbia almeno una carta da mostrare per ogni seme, allora la sua primiera è considerata nulla.
