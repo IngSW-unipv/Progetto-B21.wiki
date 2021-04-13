@@ -1,0 +1,1 @@
+![](https://i.postimg.cc/qMdNxc7g/Classi-Concettuali.png)
