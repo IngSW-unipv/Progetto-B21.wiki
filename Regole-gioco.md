@@ -49,8 +49,10 @@ Ad ogni fine smazzata, anche nel caso di gioco composto da più partite tra stes
 
 ### Distribuzione delle carte
 Scopone normale: si distribuiscono 9 carte a testa e 4 se ne mettono sul tavolo; se 3 delle 4 carte sul tavolo sono Re, si effettua una nuova distribuzione, poiché nessun giocatore potrebbe fare scopa
+
 Scopone scientifico: si distribuiscono 10 carte a testa senza mettere carte sul tavolo
-Gioco della carta
+
+### Gioco della carta
 Inizia a giocare il primo giocatore attivo alla destra del mazziere, il turno passa quindi al successivo giocatore in senso antiorario.
 
 Ogni giocatore di mano deve giocare una carta tenendo presente che:
@@ -58,6 +60,7 @@ Ogni giocatore di mano deve giocare una carta tenendo presente che:
 può prendere la carta in tavola che ha lo stesso valore della carta da lui giocata,
 può prendere le carte in tavola la cui somma è uguale al valore della carta da lui giocata
 Se vi sono diverse combinazioni di carte che il giocatore può prendere giocando la sua carta, si è obbligati a prendere la carta in tavola dello stesso valore. Fatta salva questa regola, se vi sono più combinazioni composte da un diverso numero di carte, il giocatore può scegliere quella che più gli conviene.
+
 Per esempio: se vi sono sul tavolo un tre, un cinque e un fante (valore 8), il giocatore giocando un fante (valore 8) può prendere solo il fante; se in tavola ci sono un asso (valore 1), un tre, un quattro e un cinque, il giocatore, giocando un cavallo (valore 9) può scegliere se prendere asso, tre e cinque oppure quattro e cinque a suo piacimento. Se il giocatore può fare almeno un tipo di presa è costretto a prendere e non può quindi scartare la carta.
 
 Se un giocatore prende tutte le carte in tavola fa scopa ad eccezione che ciò avvenga nell'ultima giocata dell'ultima mano di una smazzata.
@@ -103,4 +106,5 @@ In caso di ulteriore parità si proseguirà con altre smazzate sino a che non sa
 
 ### Varianti
 Scopone normale o a 9 carte: si distribuiscono 9 carte a testa e 4 se ne mettono sul tavolo
+
 Scopone scientificoo a 10 carte: si distribuiscono 10 carte a testa senza mettere carte sul tavolo
