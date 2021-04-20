@@ -1,10 +1,10 @@
-## UC1: Creazione account
+## UC1: Creazione o accesso ad un account
 
-Il giocatore avvia il gioco, seleziona l'opzione per la creazione dell'account, immettere un nome utente e una password che saranno poi utilizzati per accedere nuovamente all'account.
+Il giocatore avvia il gioco, seleziona l'opzione per la creazione o l'accesso dell'account. Nel caso della creazione di un nuovo account, immette un nome utente e una password che saranno poi utilizzati per accedere nuovamente all'account.
 
-## UC2: Creazione di una lobby
+## UC2: Creazione o accesso ad una lobby
 
-Il giocatore avvia il gioco, decide la modalità della partita e crea una lobby pubblica, scegliendo il nome ed aggiungendo eventualmente una password per renderla privata.
+Il giocatore accede all'account, decide la modalità della partita e crea una lobby pubblica o accede ad una lobby esistente, scegliendo il nome ed eventualmente una password in caso di lobby privata.
 
 ## UC3: Partecipa ad una partita
 
