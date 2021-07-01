@@ -12,7 +12,7 @@
 
 * **scopa**: quando un giocatore con una presa non lascia carte sul tappeto.
 
-* **sette bello**: sette(7) del seme "denari".
+* **sette bello**: sette(7) del seme "denari", fornisce punto aggiuntivo.
 
 * **primiera**: combinazione di carte che permettono di ottenere un punto aggiuntivo.
 
