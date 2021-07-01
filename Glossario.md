@@ -11,3 +11,7 @@ Elenco dei termini specifici del gioco:
 * **partita**: la fase di gioco composta da una o più smazzate.
 
 * **scopa**: quando un giocatore con una presa non lascia carte sul tappeto.
+
+* **sette bello**: sette(7) del seme "denari".
+
+* **primiera**: combinazione di carte che permettono di ottenere un punto aggiuntivo.
