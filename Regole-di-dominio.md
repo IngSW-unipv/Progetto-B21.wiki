@@ -32,7 +32,6 @@ Asso (A):		1
 
 
 ### Designazione del mazziere
-Il mazziere è il giocatore da cui parte la distribuzione delle carte.
 Quando il gioco ha inizio, il mazziere viene stabilito casualmente dal sistema.
 Ad ogni fine smazzata, anche nel caso di gioco composto da più partite tra stessi giocatori, il mazziere gira in senso antiorario e cioè il prossimo mazziere sarà quello seduto alla destra del mazziere precedente.
 
@@ -96,7 +95,7 @@ In caso di ulteriore parità si proseguirà con altre smazzate sino a che non sa
 ### Varianti
 Scopone normale o a 9 carte: si distribuiscono 9 carte a testa e 4 se ne mettono sul tavolo
 
-Scopone scientificoo a 10 carte: si distribuiscono 10 carte a testa senza mettere carte sul tavolo
+Scopone scientifico a 10 carte: si distribuiscono 10 carte a testa senza mettere carte sul tavolo
 
 
 Fonte: https://giochistars.it/scopone-scientifico/regole-scopone-scientifico/
