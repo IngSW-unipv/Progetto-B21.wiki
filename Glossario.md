@@ -1,4 +1,4 @@
-Elenco dei termini specifici del gioco:
+### Elenco dei termini specifici del gioco:
 
 * **smazzata**: la fase di gioco che inizia con la distribuzione delle carte e si conclude con il conteggio dei punti;
 
@@ -15,3 +15,5 @@ Elenco dei termini specifici del gioco:
 * **sette bello**: sette(7) del seme "denari".
 
 * **primiera**: combinazione di carte che permettono di ottenere un punto aggiuntivo.
+
+* **mazziere**: il mazziere è il giocatore da cui parte la distribuzione delle carte.
