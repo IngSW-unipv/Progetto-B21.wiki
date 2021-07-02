@@ -9,31 +9,31 @@ Si gioca con un mazzo di 40 carte italiane tradizionali. I giocatori possono sel
 
 Il valore delle carte:
 
-Re (K):			10
+_Re (K)_:			10
 
-Cavallo / Donna (Q):	9
+_Cavallo / Donna (Q)_:	9
 
-Fante (J):		8
+_Fante (J)_:		8
 
-7:			7
+_7_:			7
 
-6:			6
+_6_:			6
 
-5:			5
+_5_:			5
 
-4:			4
+_4_:			4
 
-3:			3
+_3_:			3
 
-2:			2
+_2_:			2
 
-Asso (A):		1
+_Asso (A)_:		1
 
 
 
 ### Designazione del mazziere
 Quando il gioco ha inizio, il mazziere viene stabilito casualmente dal sistema.
-Ad ogni fine smazzata, anche nel caso di gioco composto da più partite tra stessi giocatori, il mazziere gira in senso antiorario e cioè il prossimo mazziere sarà quello seduto alla destra del mazziere precedente.
+Ad ogni fine _smazzata_, anche nel caso di gioco composto da più partite tra stessi giocatori, il mazziere gira in senso antiorario e cioè il prossimo mazziere sarà quello seduto alla destra del mazziere precedente.
 
 ### Distribuzione delle carte
 Scopone normale: si distribuiscono 9 carte a testa e 4 se ne mettono sul tavolo; se 3 delle 4 carte sul tavolo sono Re, si effettua una nuova distribuzione, poiché nessun giocatore potrebbe fare scopa
