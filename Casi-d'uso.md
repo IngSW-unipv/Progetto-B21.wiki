@@ -48,6 +48,4 @@ Il giocatore accede all'account, decide la modalità della partita e crea una lo
 **REQUISITI SPECIALI:** 
 * Interfaccia utente grafica o testuale.
 
-**PROBLEMI APERTI:**
-* Far sì che il gioco sia multipiattaforma, ossia disponibile sia su dispositivo mobile sia su pc
 
