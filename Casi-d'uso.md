@@ -1,10 +1,14 @@
-## UC1: Creazione o accesso ad un account
+## UC1: Creazione ed inserimento nickname
 
-Il giocatore avvia il gioco, inserisce un username e seleziona la modalità con la quale vorrà giocare.
+Il giocatore avvia il gioco, inserisce un nickname (che dovrà essere reinserito ad ogni futuro avvio del gioco) e seleziona la modalità con la quale vorrà giocare.
+
+***
 
 ## UC2: Creazione o accesso ad una lobby
 
-Il giocatore accede all'account, decide la modalità della partita e crea una lobby pubblica o accede ad una lobby esistente, scegliendo il nome ed eventualmente una password in caso di lobby privata.
+Il giocatore accede all'account, decide la modalità della partita e crea una lobby pubblica o accede ad una lobby esistente, inserendo l'indirizzo IP della partita.
+
+***
 
 ## UC3: Partecipa ad una partita
 
@@ -39,7 +43,7 @@ Il giocatore accede all'account, decide la modalità della partita e crea una lo
 
  2.Il gioco avvia un timer di durata fissa.
 
-  3.a Se il timer scade, la partita in corso termina: la squadra del giocatore che ha abbandonato la partita viene dichiarata sconfitta.
+  3.a Se il timer scade, il giocatore assente viene sostituito con un giocatore con intelligenza artificiale.
 
   3.b Se il giocatore in questione si ricollega prima che il timer scada, la partita viene ripristinata al punto in cui era stata interrotta: la partita continua normalmente.
 
