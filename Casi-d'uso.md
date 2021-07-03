@@ -29,7 +29,7 @@ Il giocatore accede all'account, decide la modalità della partita e crea una lo
   2. Una volta raggiunti i 4 giocatori nella stessa lobby, la partita viene avviata.
   3. Ogni giocatore, a turno, effettua la propria mossa.
   4. Una volta terminate le carte in gioco, la _smazzata_ termina.
-  5. Viene calcolato il punteggio totale delle due squadre.
+  5. Viene calcolato il punteggio parziale delle due squadre.
 
   _Vengono ripetuti i punti 3,4,5 finché una delle due squadre non raggiunge il punteggio prestabilito._
 
