@@ -2,6 +2,13 @@
 
 Il giocatore avvia il gioco, inserisce un nickname (che dovrà essere reinserito ad ogni futuro avvio del gioco) e seleziona la modalità con la quale vorrà giocare.
 
+**SCENARI ALTERNATIVI**: 
+
+  1. Il giocatore non inserisce il proprio nickname prima di selezionare un pulsante relativo alle due modalità di gioco(singleplayer o multiplayer):
+
+      Viene mostrato un messaggio di errore, in cui si invita il giocatore a inserire il proprio nickname prima di continuare.
+
+
 ***
 
 ## UC2: Creazione o accesso ad una lobby
