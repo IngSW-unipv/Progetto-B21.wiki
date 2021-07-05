@@ -5,11 +5,12 @@ Il sistema deve permettere ad ogni utente di avviare e portare a termine una par
 > ### 2. Requisiti di sistema
 Il sistema deve:
 * Consentire al giocatore di scegliere il proprio nickname personale.
+* Dare una piccola introduzione sul gioco al giocatore.
 * Attivare o disattivare l'audio fornito dal gioco.
 * Permettere al giocatore di giocare in modalità single player, aggiungendo 3 bot al giocatore principale.
 * Permettere al giocatore di giocare in modalità multiplayer, consentendo la creazione di una lobby o l'accesso ad una lobby.
-* Accedere alla lobby inserendo l'indirizzo IP della partita.
-* Una volta raggiunto il numero necessario di giocatori, deve avviare la partita e formare le squadre.
+* Accedere alla lobby inserendo il nome della partita.
+* Una volta raggiunto il numero necessario di giocatori, permettere l'avvio della partita e la formazione delle squadre.
 * Fornire feedback immediati sulle mosse effettuate dai giocatori.
 * Imporre un tempo massimo (impostato a 20s) per fare la giocata, al fine di non allungare i tempi morti.
 * Permettere la scelta della presa, nel caso di più prese multiple disponibili.
