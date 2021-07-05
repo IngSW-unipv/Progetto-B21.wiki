@@ -12,7 +12,7 @@ Il giocatore avvia il gioco, inserisce un nickname (che dovrà essere reinserito
 ***
 
 
-## UC3: Gioca in modalità Singleplayer
+## UC2: Gioca in modalità Singleplayer
 
 **PORTATA:** Gioco "scopone scientifico".
 
