@@ -1,3 +1,5 @@
+[![Architecture-2.png](https://i.postimg.cc/pX2KQCLS/Architecture-2.png)](https://postimg.cc/V5VSmjM9)
+
 L'architettura utilizzata per questo progetto è del tipo MVC (Model - View - Controller)
 Nello schema architetturale MVC l'applicazione viene suddivisa in tre gruppi principali di componenti: modelli, visualizzazioni e controller. Questo schema consente di realizzare la separazione delle competenze. Grazie all'uso di questo schema, le richieste dell'utente vengono indirizzate a un controller responsabile di interagire con il modello per eseguire le azioni dell'utente e/o recuperare i risultati delle query.
 
