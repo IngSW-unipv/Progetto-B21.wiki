@@ -11,7 +11,15 @@ Il controller gestisce l'accoppiamento tra GUI e modello.
 Gestisce la GUI
 
 
+Il singleplayer è composto di 4 thread, ognuno per ogni giocatore che partecipa alla partita (Human o Bot che sia). I thread interagiscono tra di loro, andando a modificare lo stato del game, ovvero la board di gioco.
 
+L'architettura RMI la usiamo per far comunicare due oggetti remoti tramite l'interfaccia. 
+
+**Server:**
+Il server usa un handler, unico per ogni client.
+
+**Client:**
+Il client invece usa un client.
 
 
 
