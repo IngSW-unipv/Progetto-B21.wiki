@@ -24,6 +24,8 @@ Il client invoca i metodi offerti dall'interfaccia RemoteClientHandler.
 
 
 # Modelli concettuali dell'architettura
+*Model*
 [![singleplayer.png](https://i.postimg.cc/g268MYnT/singleplayer.png)](https://postimg.cc/sMsMxCPY)
 
+*Client/Server*
 [![multiplayer.png](https://i.postimg.cc/CLYwr0mx/multiplayer.png)](https://postimg.cc/23cp3Pss)
