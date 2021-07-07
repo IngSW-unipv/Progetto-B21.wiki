@@ -36,4 +36,4 @@ L'architettura del progetto è basata su uno schema RMI. [Documentazione RMI](ht
 # Prova
 [![singleplayer.png](https://i.postimg.cc/g268MYnT/singleplayer.png)](https://postimg.cc/sMsMxCPY)
 # Prova
-[![multiplayer.png](https://i.postimg.cc/hvztSGWF/multiplayer.png)](https://postimg.cc/H8mgzdk3)
+[![multiplayer.png](https://i.postimg.cc/CLYwr0mx/multiplayer.png)](https://postimg.cc/23cp3Pss)
