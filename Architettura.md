@@ -1,5 +1,3 @@
-[![Architecture-2.png](https://i.postimg.cc/pX2KQCLS/Architecture-2.png)](https://postimg.cc/V5VSmjM9)
-
 L'architettura utilizzata per questo progetto è del tipo MVC (Model - View - Controller)
 Nello schema architetturale MVC l'applicazione viene suddivisa in tre gruppi principali di componenti: modelli, visualizzazioni e controller. Questo schema consente di realizzare la separazione delle competenze. Grazie all'uso di questo schema, le richieste dell'utente vengono indirizzate a un controller responsabile di interagire con il modello per eseguire le azioni dell'utente e/o recuperare i risultati delle query.
 
@@ -34,3 +32,8 @@ Il client invece usa un client.
 
 
 L'architettura del progetto è basata su uno schema RMI. [Documentazione RMI](https://docs.oracle.com/javase/6/docs/technotes/guides/rmi/)
+
+# Prova
+[![singleplayer.png](https://i.postimg.cc/g268MYnT/singleplayer.png)](https://postimg.cc/sMsMxCPY)
+# Prova
+[![multiplayer.png](https://i.postimg.cc/hvztSGWF/multiplayer.png)](https://postimg.cc/H8mgzdk3)
