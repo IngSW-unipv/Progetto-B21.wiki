@@ -18,8 +18,11 @@ Il sistema deve:
 * Il punteggio parziale deve essere memorizzato per tutta la partita e, alla fine di ogni _smazzata_, dovrà essere mostrato sul pannello.
 * Se il punteggio necessario non è raggiunto, avviare una nuova smazzata.
 * Mostrare il punteggio finale e la squadra vincitrice.
-
 ***
+> ### 3. Requisiti di dominio
+Vedi [regole di dominio](https://github.com/IngSW-unipv/Progetto-B21/wiki/Regole-di-dominio)
+***
+
 # Requisiti non funzionali
 > ### 1. Requisiti di prodotto
 * L'interfaccia grafica vuole essere facilmente comprensibile a chiunque voglia approcciarsi al gioco.
