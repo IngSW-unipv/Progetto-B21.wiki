@@ -64,7 +64,7 @@ Il giocatore avvia il gioco, inserisce un nickname (che dovrà essere reinserito
 
 ## UC3: Creazione lobby Multiplayer
 
-Il giocatore, dopo aver avviato il gioco, inserisce il proprio nickname e fa click sul pulsante MULTIPLAYER per accedere alla schermata relativa al multiplayer. Dopo di che, clicca sul pulsante CREA LOBBY e, nell'apposita area di testo, inserisce il nome della lobby e premere sulla scritta CREA.
+Il giocatore, dopo aver avviato il gioco, inserisce il proprio nickname e fa click sul pulsante MULTIPLAYER per accedere alla schermata relativa al multiplayer. Dopo di che, clicca sul pulsante CREA LOBBY e, nell'apposita area di testo, inserisce il nome della lobby e preme sulla scritta CREA.
  
 ## UC4: Unione alla lobby multiplayer
 
