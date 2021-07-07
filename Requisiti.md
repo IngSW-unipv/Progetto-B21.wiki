@@ -23,7 +23,6 @@ Il sistema deve:
 > ### 1. Requisiti di prodotto
 * L'interfaccia grafica vuole essere facilmente comprensibile a chiunque voglia approcciarsi al gioco.
 * I tempi di risposta del sistema sono pressoché immediati.
-* Il sistema è eseguibile su qualsiasi macchina in possesso di un IDE, tramite esecuzione della classe main. 
 
 > ### 2. Requisiti organizzativi
 * Il progetto verrà realizzato usando Java.
