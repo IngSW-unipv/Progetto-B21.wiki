@@ -4,7 +4,7 @@ Nello schema architetturale MVC l'applicazione viene suddivisa in tre gruppi pri
 
 **Modello:**
 Il modello è diviso in due modalità di gioco, singleplayer e multiplayer.
-Nel singleplayer ci sono dei Player, che sono un umano e tre bot, e che sono divisi in due Team. I Player interagiscono con un Game, che tiene le informazioni relative allo stato della partita. Alla fine i punti sono calcolati da un oggetto Callculator.
+Nel singleplayer ci sono dei Player, che sono un umano e tre bot, e che sono divisi in due Team. I Player interagiscono con un Game, che tiene le informazioni relative allo stato della partita. Alla fine i punti sono calcolati da un oggetto Calculator.
 Nel multiplayer si ha un Client che interagisce con un server utilizzando uno stub ClientHandler. Sul server viene simulata una partita MultiplayerGame, a cui si collegano da 1 a 4 giocatori che sono rappresentati dai loro Handler, che possono essere anche di tipo BotHandler se non si raggiunge il numero di 4 giocatori. Ad ogni modifica dello stato di gioco, viene inviata una notifica a tutti gli Handler.
 
 **Controller:**
