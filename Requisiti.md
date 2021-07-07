@@ -5,8 +5,8 @@ Il sistema deve permettere ad ogni utente di avviare e portare a termine una par
 > ### 2. Requisiti di sistema
 Il sistema deve:
 * Consentire al giocatore di scegliere il proprio nickname personale.
-* Dare una piccola introduzione sul gioco al giocatore.
-* Sezione help utile alla comprensione delle meccaniche di gioco.
+* Dare una breve introduzione sul gioco al giocatore.
+* Fornire una sezione help utile alla comprensione delle meccaniche di gioco.
 * Attivare o disattivare l'audio fornito dal gioco.
 * Permettere al giocatore di giocare in modalità single player, aggiungendo 3 bot al giocatore principale.
 * Permettere al giocatore di giocare in modalità multiplayer, consentendo la creazione di una lobby o l'accesso ad una lobby.
@@ -15,12 +15,12 @@ Il sistema deve:
 * Fornire feedback immediati sulle mosse effettuate dai giocatori.
 * Imporre un tempo massimo (impostato a 20s) per fare la giocata, al fine di non allungare i tempi morti.
 * Permettere la scelta della presa, nel caso di più prese multiple disponibili.
-* Il punteggio parziale deve essere memorizzato per tutta la partita e, alla fine di ogni _smazzata_, dovrà essere mostrato sul pannello.
+* Il punteggio parziale deve essere memorizzato per tutta la partita e, alla fine di ogni smazzata, dovrà essere mostrato sul pannello.
 * Se il punteggio necessario non è raggiunto, avviare una nuova smazzata.
 * Mostrare il punteggio finale e la squadra vincitrice.
 ***
 > ### 3. Requisiti di dominio
-Vedi [regole di dominio](https://github.com/IngSW-unipv/Progetto-B21/wiki/Regole-di-dominio)
+Vedi [regole di dominio](https://github.com/IngSW-unipv/Progetto-B21/wiki/Regole-di-dominio).
 ***
 
 # Requisiti non funzionali
