@@ -82,6 +82,8 @@ Il giocatore avvia il gioco, inserisce un nickname (che dovrà essere reinserito
   2. Il giocatore fa un click sul pulsante "MULTIPLAYER".
   3. Il giocatore decide di creare una lobby, decidendone il nome e aspettando che altri utenti si colleghino alla partita.
 
+***
+
 ## UC4: Unione alla lobby multiplayer
 
 Il giocatore, dopo aver inserito il proprio nickname, seleziona la modalità multiplayer e, successivamente, decide di entrare in una lobby già esistente. Per fare ciò deve essere a conoscenza del nome della lobby, che andrà ad inserire nell'apposito spazio, e in seguito dovrà attendere che il creatore della lobby avvii la partita.
