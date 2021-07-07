@@ -14,7 +14,7 @@ Le classi di controllo gestiscono l'accoppiamento tra GUI e modello. Per gestire
 È la vista dell'utente, che comprende le interfacce grafiche, i bottoni e la grafica delle carte.
 
 # Server/Client
-Si utilizza un'architettura Server/Client [basata su  RMI.](https://docs.oracle.com/javase/6/docs/technotes/guides/rmi/) Il client si collega al server e si registra, per cui gli viene assegnato un ClientHandler. Server e client si possono chiamare metodi definiti nelle interfacce remote rispettive.
+Si utilizza un'architettura Server/Client basata su [RMI.](https://docs.oracle.com/javase/6/docs/technotes/guides/rmi/) Il client si collega al server e si registra, per cui gli viene assegnato un ClientHandler. Server e client si possono chiamare metodi definiti nelle interfacce remote rispettive.
 
 **Server:**
 Il server assegna un ClientHandler ad ogni Client.
