@@ -2,4 +2,4 @@
 
 _Diagramma delle classi del modello_
 
-[![UML-Classi.png](https://i.postimg.cc/FRPCp3p0/UML-Classi.png)](https://postimg.cc/jw7hdWGj)
+![](https://i.postimg.cc/x1r7mJLx/Whats-App-Image-2021-07-07-at-22-03-03.jpg)
