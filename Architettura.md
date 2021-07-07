@@ -28,5 +28,11 @@ Il singleplayer è composto di 4 thread, ognuno per ogni giocatore che partecipa
 
 # Gestione SinglePlayer
 [![singleplayer.png](https://i.postimg.cc/g268MYnT/singleplayer.png)](https://postimg.cc/sMsMxCPY)
+
+
 # Gestione MultiPlayer
+
+
+In pratica l'rmi serve a fare comunicare due oggetti remoti tramite un'interfaccia.
+
 [![multiplayer.png](https://i.postimg.cc/CLYwr0mx/multiplayer.png)](https://postimg.cc/23cp3Pss)
