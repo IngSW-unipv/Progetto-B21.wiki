@@ -81,18 +81,6 @@ Il giocatore avvia il gioco, inserisce un nickname (che dovrà essere reinserito
   1. Il giocatore inserisce il proprio nickname nell'apposita area di testo.
   2. Il giocatore fa un click sul pulsante "MULTIPLAYER".
   3. Il giocatore decide di creare una lobby, decidendone il nome e aspettando che altri utenti si colleghino alla partita.
-  4. Gli altri utenti tre si uniscono alla partita.
-  5. Il creatore della lobby dà inizio alla partita.
-
-  _Da questo momento in poi si ripetono gli stessi punti della modalità "SINGLEPLAYER"._
-
-**SCENARI ALTERNATIVI**: 
-
-  1. Almeno uno dei 4 giocatori chiude la connessione (per qualsiasi motivo):
-
-      Il sistema continua a decrementare il timer e, dunque, per il/i giocatore/i in questione viene effettuata la mossa seguendo la logica dei bot.
-
-***
 
 ## UC4: Unione alla lobby multiplayer
 
