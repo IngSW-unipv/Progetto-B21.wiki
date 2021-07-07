@@ -64,26 +64,8 @@ Il giocatore avvia il gioco, inserisce un nickname (che dovrà essere reinserito
 
 ## UC3: Creazione lobby Multiplayer
 
-**PORTATA:** Gioco "scopone scientifico".
-
-**LIVELLO:** Obiettivo Utente.
-
-**ATTORE PRIMARIO**: Giocatore.
-
-**PARTI INTERESSATE**: 4 Giocatori.
-
-**PRE-CONDIZIONI**: Il gioco deve essere aggiornato all'ultima versione disponibile e i giocatori devono essere 4.
-
-**GARANZIA DI SUCCESSO**: Viene calcolato e mostrato il punteggio finale, definendo la coppia di giocatori vincitrice.
-
-**SCENARIO PRINCIPALE DI SUCCESSO**: 
-
-  1. Il giocatore inserisce il proprio nickname nell'apposita area di testo.
-  2. Il giocatore fa un click sul pulsante "MULTIPLAYER".
-  3. Il giocatore decide di creare una lobby, decidendone il nome e aspettando che altri utenti si colleghino alla partita.
-
-***
-
+Il giocatore, dopo aver avviato il gioco, inserisce il proprio nickname e fa click sul pulsante MULTIPLAYER per accedere alla schermata relativa al multiplayer. Dopo di che, clicca sul pulsante CREA LOBBY e, nell'apposita area di testo, inserisce il nome della lobby e premere sulla scritta CREA.
+ 
 ## UC4: Unione alla lobby multiplayer
 
 Il giocatore, dopo aver inserito il proprio nickname, seleziona la modalità multiplayer e, successivamente, decide di entrare in una lobby già esistente. Per fare ciò deve essere a conoscenza del nome della lobby, che andrà ad inserire nell'apposito spazio, e in seguito dovrà attendere che il creatore della lobby avvii la partita.
