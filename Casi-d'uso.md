@@ -22,7 +22,7 @@ Il giocatore avvia il gioco, inserisce un nickname (che dovrà essere reinserito
 
 **PARTI INTERESSATE**: Il giocatore.
 
-**PRE-CONDIZIONI**: Il gioco deve essere aggiornato all'ultima versione disponibile e il giocatore deve aver inserito il proprio nickname.
+**PRE-CONDIZIONI**: Il gioco deve essere aggiornato all'ultima versione disponibile.
 
 **GARANZIA DI SUCCESSO**: Vengono mostrate le mosse del giocatore e dei tre bot e alla fine viene calcolato e mostrato il punteggio finale, definendo il team vincitore.
 
